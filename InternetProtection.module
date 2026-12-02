@@ -1,0 +1,66 @@
+#!name=Claude Malaysia Fixed Exit - Expanded
+#!desc=Route Claude/Anthropic and listed related services through the named Malaysia node. Broad third-party rules may affect other apps.
+
+[Rule]
+# Core domains
+DOMAIN-SUFFIX,anthropic.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,claude.ai,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,claude.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,clau.de,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,claudemcpclient.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,claudemcpcontent.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,claudeusercontent.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,modelcontextprotocol.io,🇲🇾 马来西亚-边缘节点
+
+# CDN / static resources
+DOMAIN,servd-anthropic-website.b-cdn.net,🇲🇾 马来西亚-边缘节点
+DOMAIN,anthropic.com.cdn.cloudflare.net,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,cdn.anthropic.com,🇲🇾 马来西亚-边缘节点
+DOMAIn-suffix,anthropic.com.cdn.cloudflare.net,🇲🇾 马来西亚-边缘节点
+domain-suffix,servd-anthropic-website.b-cdn.net,🇲🇾 马来西亚-边缘节点
+
+# Authentication / content
+DOMAIN,anthropic.auth0.com,🇲🇾 马来西亚-边缘节点
+DOMAIN,anthropic-com.ghost.io,🇲🇾 马来西亚-边缘节点
+
+#KYC
+DOMAIN-suffix,maps.googleapis.com,🇲🇾 马来西亚-边缘节点
+domain-suffix,withpersona.com,🇲🇾 马来西亚-边缘节点
+domain-keyword,persona,🇲🇾 马来西亚-边缘节点
+domain-suffix,frompersona.com,🇲🇾 马来西亚-边缘节点
+
+
+# Telemetry / monitoring (shared services)
+DOMAIN-SUFFIX,sentry.io,🇲🇾 马来西亚-边缘节点
+DOMAIN-SUFFIX,statsigapi.net,🇲🇾 马来西亚-边缘节点
+DOMAIN-suffix,browser-intake-us5-datadoghq.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,datadog,🇲🇾 马来西亚-边缘节点
+domain-keyword,sentry,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,sift,🇲🇾 马来西亚-边缘节点
+
+# Support / third-party widgets (shared services)
+DOMAIN-SUFFIX,intercom.io,🇲🇾 马来西亚-边缘节点I
+DOMAIN-SUFFIX,intercomcdn.com,🇲🇾 马来西亚-边缘节点
+DOMAIN-suffix,cdn.usefathom.com,🇲🇾 马来西亚-边缘节点
+domain-keyword,intercom,🇲🇾 马来西亚-边缘节点
+domain-keyword,usefathom,🇲🇾 马来西亚-边缘节点
+
+# Keyword fallbacks
+domain-keyword,anth,🇲🇾 马来西亚-边缘节点
+domain-keyword,anthrop,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,anthropic,🇲🇾 马来西亚-边缘节点
+DOmain-keyword,clau,🇲🇾 马来西亚-边缘节点
+domain-keyword,claud,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,claude,🇲🇾 马来西亚-边缘节点
+
+
+# IP / ASN fallbacks
+IP-CIDR,160.79.104.0/21,🇲🇾 马来西亚-边缘节点,no-resolve
+IP-CIDR6,2607:6bc0::/32,🇲🇾 马来西亚-边缘节点,no-resolve
+IP-ASN,399358,🇲🇾 马来西亚-边缘节点,no-resolve
+
+GEOSITE,anthropic,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,datadog,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,sentry,🇲🇾 马来西亚-边缘节点
+DOMAIN-KEYWORD,sift,🇲🇾 马来西亚-边缘节点
+GEOSITE,category-ntp,🇲🇾 马来西亚-边缘节点
