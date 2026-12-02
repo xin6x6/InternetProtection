@@ -1,6 +1,12 @@
 #!name=Claude Malaysia Fixed Exit - Expanded
 #!desc=Route Claude/Anthropic and listed related services through the named Malaysia node. Broad third-party rules may affect other apps.
 
+bypass-system = false
+dns-server = https://dns.google/dns-query#proxy
+dns-direct-system = false
+dns-fallback-system = false
+fallback-dns-server = https://cloudflare-dns.com/dns-query#proxy
+
 [Rule]
 # Core domains
 DOMAIN-SUFFIX,anthropic.com,🇲🇾 马来西亚-边缘节点
